@@ -2,9 +2,9 @@
 
 :root {
     --header-blue: #064382;
-    --navy: #1a365d;
-    --navy-deep: #10243f;
-    --navy-dark: #0b1a2e;
+    --navy: #064382;
+    --navy-deep: #042f5c;
+    --navy-dark: #032242;
     --gold: #b8860b;
     --gold-dark: #946a07;
     --gold-hover: #7c5805;
@@ -390,7 +390,7 @@ header {
    Hero Section
    ================================ */
 #hero {
-    background: radial-gradient(circle at 50% 22%, #234778 0%, #173156 58%, #0f223d 100%);
+    background-color: var(--header-blue);
     color: var(--white);
     text-align: center;
     padding: 0 16px;
@@ -724,7 +724,7 @@ header {
    Areas Serviced Section
    ================================ */
 #areas {
-    background: radial-gradient(circle at 50% 30%, #21426f 0%, #162e50 65%, #0f223d 100%);
+    background-color: var(--header-blue);
     color: var(--white);
     text-align: center;
     padding: 12px 16px;
@@ -992,7 +992,7 @@ header {
    Subpages Shared Layout
    ================================ */
 .page-header {
-    background: radial-gradient(circle at 50% 25%, #234778 0%, #173156 60%, #0f223d 100%);
+    background-color: var(--header-blue);
     color: var(--white);
     padding: 46px 20px;
     text-align: center;
