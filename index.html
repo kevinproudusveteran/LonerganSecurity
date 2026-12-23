@@ -3,29 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lonergan Security Solutions LLC | NYS Licensed Private Investigator</title>
-    <meta name="description" content="NYS licensed private investigator (#11000240434) serving Westchester & NYC. Corporate investigations, executive protection, and background checks.">
+    <title>NYS Licensed Private Investigator &mdash; Westchester &amp; NYC | Lonergan Security Solutions LLC</title>
+    <meta name="description" content="Lonergan Security Solutions LLC — NYS licensed private investigator in Tuckahoe serving Westchester &amp; NYC. Investigations, protection &amp; checks: (914) 350-8852.">
     <meta name="theme-color" content="#064382">
     <link rel="canonical" href="https://lonergansecuritysolutions.com/">
     <link rel="icon" type="image/png" href="favicon.png">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Lonergan Security Solutions LLC">
-    <meta property="og:title" content="Lonergan Security Solutions LLC | NYS Licensed Private Investigator">
-    <meta property="og:description" content="NYS licensed private investigator (#11000240434) serving Westchester & NYC. Corporate investigations, executive protection, and background checks.">
+    <meta property="og:title" content="NYS Licensed Private Investigator — Westchester &amp; NYC | Lonergan Security Solutions LLC">
+    <meta property="og:description" content="Lonergan Security Solutions LLC — NYS licensed private investigator in Tuckahoe serving Westchester &amp; NYC. Investigations, protection &amp; checks: (914) 350-8852.">
     <meta property="og:url" content="https://lonergansecuritysolutions.com/">
     <meta property="og:image" content="https://lonergansecuritysolutions.com/emblem.png">
 
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Lonergan Security Solutions LLC | NYS Licensed Private Investigator">
-    <meta name="twitter:description" content="NYS licensed private investigator (#11000240434) serving Westchester & NYC. Corporate investigations, executive protection, and background checks.">
+    <meta name="twitter:title" content="NYS Licensed Private Investigator — Westchester &amp; NYC | Lonergan Security Solutions LLC">
+    <meta name="twitter:description" content="Lonergan Security Solutions LLC — NYS licensed private investigator in Tuckahoe serving Westchester &amp; NYC. Investigations, protection &amp; checks: (914) 350-8852.">
     <meta name="twitter:image" content="https://lonergansecuritysolutions.com/emblem.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="styles.css?v=7">
+    <link rel="stylesheet" href="styles.css?v=8">
 
     <script type="application/ld+json">
     {
@@ -35,7 +35,7 @@
         "url": "https://lonergansecuritysolutions.com/",
         "logo": "https://lonergansecuritysolutions.com/emblem.png",
         "image": "https://lonergansecuritysolutions.com/emblem.png",
-        "description": "Licensed by the New York State Department of State as a Private Investigator (License #11000240434). Investigative services, corporate security consulting, executive protection, and background checks serving Westchester County and New York City.",
+        "description": "Licensed by the New York State Department of State as a Private Investigator (License #11000240434). Investigative services, corporate security consulting, executive protection, and background checks based in Tuckahoe, NY, serving Westchester County and New York City.",
         "telephone": "+1-914-350-8852",
         "email": "contact@lonergansecuritysolutions.com",
         "address": {
@@ -68,10 +68,23 @@
 
             <div class="nav-actions">
                 <nav class="nav-links" aria-label="Primary navigation">
+                    <a href="index.html" aria-current="page">Home</a>
                     <a href="#about">About Us</a>
-                    <a href="#services">Services</a>
-                    <a href="faqs.html">FAQs</a>
+                    <div id="servicesDropdown" class="nav-dropdown">
+                        <button id="servicesDropdownBtn" class="nav-dropdown-trigger" type="button" onclick="toggleServicesDropdown(event)" aria-expanded="false" aria-controls="servicesDropdownMenu">
+                            Our Services <span aria-hidden="true">&#9662;</span>
+                        </button>
+                        <div id="servicesDropdownMenu" class="nav-dropdown-menu">
+                            <a href="corporate-services.html">Corporate Services</a>
+                            <a href="executive-protection.html">Executive Protection</a>
+                            <a href="youth-security.html">Youth Event Security</a>
+                            <a href="background-checks.html">Background Checks &amp; Attorney Support</a>
+                            <a href="comprehensive-investigations.html">Comprehensive Investigations</a>
+                            <a href="additional-services.html">Additional Services</a>
+                        </div>
+                    </div>
                     <a href="#areas">Service Area</a>
+                    <a href="faqs.html">FAQs</a>
                     <a href="#contact" class="btn">Free Consultation</a>
                 </nav>
 
@@ -83,14 +96,14 @@
                     </button>
                     <nav id="navMenu" class="nav-menu" aria-label="Site directory">
                         <a href="#about" class="mobile-only" onclick="toggleMenu()">About Us</a>
-                        <a href="#services" class="mobile-only" onclick="toggleMenu()">Services</a>
+                        <a href="#services" class="mobile-only" onclick="toggleMenu()">Our Services</a>
                         <a href="#areas" class="mobile-only" onclick="toggleMenu()">Service Area</a>
                         <a href="#contact" class="mobile-only" onclick="toggleMenu()">Free Consultation</a>
                         <div class="menu-divider" aria-hidden="true"></div>
                         <a href="corporate-services.html">Corporate Services</a>
                         <a href="executive-protection.html">Executive Protection</a>
-                        <a href="youth-security.html"><span class="badge-new">*New*</span> Youth Event Security</a>
-                        <a href="background-checks.html">Background Checks</a>
+                        <a href="youth-security.html">Youth Event Security</a>
+                        <a href="background-checks.html">Background Checks &amp; Attorney Support</a>
                         <a href="comprehensive-investigations.html">Comprehensive Investigations</a>
                         <a href="additional-services.html">Additional Services</a>
                         <a href="faqs.html">FAQs</a>
@@ -115,16 +128,14 @@
                 <img src="emblem.png" alt="Lonergan Security Solutions LLC Emblem" class="hero-emblem" width="205" height="205" fetchpriority="high" decoding="async">
                 <h1>Elite Investigative &amp; Protective Services</h1>
                 <div class="subheadline">Bridging Public-Sector Integrity with Private-Sector Agility.</div>
-                <p>Discreet, diligent, and dedicated intelligence gathering and strategic consulting for law firms, corporations, and individuals.</p>
+                <p>Discreet investigations, litigation support, and protective services for law firms, corporate clients, and high-net-worth individuals &mdash; based in Tuckahoe, serving Westchester County and New York City. Trust. Integrity. Results.</p>
                 <a href="#contact" class="btn">Request a Consultation</a>
 
                 <div class="hero-call-cta">
                     <p>For immediate assistance, call us at:</p>
                     <a href="tel:9143508852" class="phone-pill">(914) 350-8852</a>
-                    <div class="hero-feature-link">
-                        <a href="youth-security.html">
-                            <span class="badge-new-light">*NEW*</span> YOUTH EVENT SECURITY
-                        </a>
+                    <div class="hero-secondary-link">
+                        <a href="youth-security.html">Youth Event Security &rarr;</a>
                     </div>
                 </div>
             </div>
@@ -138,39 +149,26 @@
                 <div class="about-content">
                     <h2>Leadership &amp; Expertise</h2>
                     <h3>Kevin C. Lonergan, Managing Member</h3>
-                    <p>Lonergan Security Solutions LLC is managed by Kevin C. Lonergan, a security executive with over three decades of operational and strategic experience. Uniquely positioned at the intersection of elite law enforcement methodology and high-level corporate risk management, Mr. Lonergan currently serves as an Assistant Vice President (AVP) of Corporate Security for a major global financial institution.</p>
-                    <p>His public-private sector crossover is backed by a decorated career as a retired Detective Squad Sergeant with the New York City Police Department (NYPD) and as a Veteran of the United States Marine Corps.</p>
+                    <p>Lonergan Security Solutions LLC is led personally by Kevin C. Lonergan, a security executive with more than 25 years of combined experience in law enforcement, corporate security, and private investigations. A retired NYPD Detective Squad Sergeant and Veteran of the United States Marine Corps, he brings specialized expertise in investigations, threat assessment, executive protection, and crisis management to every engagement.</p>
+                    <p>In the private sector, Kevin has served as an Assistant Vice President of Corporate Security &amp; Executive Protection for a Fortune 500 financial institution, managing large-scale security programs across headquarters and multi-site operations. His approach is rooted in discretion, strict legal compliance, and thorough intelligence gathering &mdash; actionable results, handled with professional confidentiality.</p>
 
                     <ul class="credentials-list">
-                        <li>NYS Private Investigator License: #11000240434 (Licensed by the NYS Department of State)</li>
-                        <li>Anti-Defamation League (ADL) Advanced Training School (ATS) on Extremist and Terrorist Threat, Washington DC</li>
-                        <li>SBA-Certified SDVOSB &amp; VOSB (SAM.gov Registered)</li>
-                        <li>NYS Armed Security Guard License: #10015559190</li>
-                        <li>FBI National Academy: Session #251</li>
-                        <li>EPI Personal Protection Specialist: Class #97</li>
-                        <li>ASIS International NYC Chapter Member</li>
+                        <li>NYS Private Investigator License #11000240434 (Licensed by the NYS Department of State)</li>
+                        <li>NYS Armed Security Guard License #10015559190</li>
                         <li>H.R. 218 LEOSA / NYS Full Carry Pistol Permit</li>
+                        <li>FBI National Academy, Session #251</li>
+                        <li>EPI Personal Protection Specialist, Class #97</li>
+                        <li>ADL Advanced Training School (ATS) on Extremist and Terrorist Threat, Washington, D.C.</li>
+                        <li>ASIS International, NYC Chapter Member</li>
+                        <li>Firm Certification: SBA-Certified SDVOSB &amp; VOSB (SAM.gov Registered)</li>
                     </ul>
-                </div>
-            </div>
-
-            <div class="container elvis-wrapper">
-                <div class="elvis-card">
-                    <div class="elvis-photo">
-                        <img src="elvis.webp" alt="Elvis, English Labrador Retriever and Official Brand Ambassador" width="210" height="210" loading="lazy" decoding="async">
-                    </div>
-                    <div class="elvis-bio">
-                        <h3>Elvis</h3>
-                        <p class="elvis-role">Official Brand Ambassador</p>
-                        <p>While our human team relies on decades of elite law enforcement and security experience, Elvis specializes in something equally essential: providing genuine calm and comfort. As an English Labrador Retriever, he is amazing with both children and adults, offering a level of support that is truly unmatched. He is the heart of our firm—a lovable "mushhead" who brings the LOVE to everything we do. Whether he is boosting team morale or just being a comforting presence, Elvis reminds us that true security is all about family, trust, and complete peace of mind.</p>
-                    </div>
                 </div>
             </div>
         </section>
 
         <section id="services">
             <div class="container">
-                <h2>Core Competencies</h2>
+                <h2>Our Services</h2>
                 <div class="services-grid">
                     <div class="service-card">
                         <h3>Strategic Corporate Investigations</h3>
@@ -180,17 +178,17 @@
                     <div class="service-card">
                         <h3>Complex Litigation Support</h3>
                         <p>Precision evidence gathering, meticulous surveillance, and expert witness interviewing designed to withstand rigorous courtroom scrutiny in civil and family law matters.</p>
-                        <a href="comprehensive-investigations.html" class="service-card-link">Explore Investigations &rarr;</a>
+                        <a href="comprehensive-investigations.html" class="service-card-link">Explore Litigation Support &rarr;</a>
                     </div>
                     <div class="service-card">
                         <h3>Physical Site Security Assessments</h3>
                         <p>Comprehensive physical security audits, observable vulnerability assessments, and physical risk mitigation strategies tailored for corporate facilities, private estates, and critical infrastructure.</p>
-                        <a href="corporate-services.html" class="service-card-link">Explore Site Assessments &rarr;</a>
+                        <a href="corporate-services.html#site-assessments" class="service-card-link">Explore Site Assessments &rarr;</a>
                     </div>
                     <div class="service-card">
                         <h3>Active Shooter Preparedness &amp; Situational Awareness</h3>
                         <p>Expert-led, non-firearms educational preparedness training tailored for corporate teams and high-net-worth families, focusing on threat recognition, crisis response, and dynamic survival strategies.</p>
-                        <a href="corporate-services.html" class="service-card-link">Explore Training Programs &rarr;</a>
+                        <a href="corporate-services.html#training" class="service-card-link">Explore Training Programs &rarr;</a>
                     </div>
                     <div class="service-card">
                         <h3>Background Checks</h3>
@@ -199,8 +197,23 @@
                     </div>
                     <div class="service-card">
                         <h3>Executive &amp; Youth Event Protection</h3>
-                        <p>Low-profile physical protection and logistics coordination for corporate executives, VIPs, high-net-worth families, and youth special events.</p>
+                        <p>Low-profile protection and logistics coordination for executives, VIPs, and high-net-worth families &mdash; plus specialized safety oversight for youth events, proms, and school dances.</p>
                         <a href="executive-protection.html" class="service-card-link">Explore Protection Services &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="elvis" aria-label="Brand Ambassador">
+            <div class="container">
+                <div class="elvis-card">
+                    <div class="elvis-photo">
+                        <img src="elvis.webp" alt="Elvis, English Labrador Retriever and Official Brand Ambassador" width="210" height="210" loading="lazy" decoding="async">
+                    </div>
+                    <div class="elvis-bio">
+                        <h3>Elvis</h3>
+                        <p class="elvis-role">Official Brand Ambassador</p>
+                        <p>While our human team relies on decades of elite law enforcement and security experience, Elvis specializes in something equally essential: providing genuine calm and comfort. As an English Labrador Retriever, he is amazing with both children and adults, offering a level of support that is truly unmatched. He is the heart of our firm&mdash;a lovable &ldquo;mushhead&rdquo; who brings the LOVE to everything we do. Whether he is boosting team morale or just being a comforting presence, Elvis reminds us that true security is all about family, trust, and complete peace of mind.</p>
                     </div>
                 </div>
             </div>
@@ -209,9 +222,8 @@
         <section id="areas">
             <div class="container">
                 <h2>Service Area</h2>
-                <p class="areas-lead">Lonergan Security Solutions provides rapid-response, elite investigative services across primary operational theaters:</p>
-                <h3 class="areas-primary">Westchester County &amp; New York City</h3>
-                <p class="areas-note">National and international consulting available upon request for corporate retainers, subject to applicable licensing laws.</p>
+                <p class="areas-lead">Based in Tuckahoe, New York, Lonergan Security Solutions provides rapid-response investigative and protective services across <strong>Westchester County and New York City</strong>, with firsthand knowledge of local jurisdictions, courts, and law-enforcement agencies.</p>
+                <p class="areas-note">National and international consulting is available upon request for corporate retainers, subject to applicable licensing and laws.</p>
             </div>
         </section>
 
@@ -219,7 +231,16 @@
             <div class="container contact-flex">
                 <div class="contact-info">
                     <h2>Request a Free Consultation</h2>
-                    <p>We handle every client inquiry with professional discretion. Contact us directly by phone or email, or use the consultation form to outline your needs.</p>
+                    <p>Every inquiry is handled with professional discretion. Call or email us directly, or send a brief initial inquiry using the form below. Please do not include sensitive or confidential details in your first message &mdash; once we have spoken and confirmed there is no conflict, we will agree on a secure way to share case material.</p>
+
+                    <div class="next-steps-box">
+                        <h3>What Happens Next</h3>
+                        <ol>
+                            <li>We review your inquiry for conflicts and fit.</li>
+                            <li>We contact you to schedule a free, confidential consultation. We respond within one business day.</li>
+                            <li>Before any work begins, you receive an Advance Statement of Services and Charges, as required by New York regulation (19 NYCRR &sect; 173.1) &mdash; no surprises, no work without your written approval.</li>
+                        </ol>
+                    </div>
 
                     <div class="info-block">
                         <strong>Direct Contact</strong>
@@ -258,47 +279,24 @@
                         <div class="service-tags-wrap">
                             <p class="service-tags-label">What services are you interested in?</p>
                             <div class="service-tags" role="group" aria-label="Services of interest">
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Corporate Services')">Corporate Services</button>
+                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Corporate Investigations &amp; Attorney Support')">Corporate Investigations &amp; Attorney Support</button>
+                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Background Checks &amp; Executive Vetting')">Background Checks &amp; Executive Vetting</button>
+                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Site Security Assessments &amp; Emergency Planning')">Site Security Assessments &amp; Emergency Planning</button>
+                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Training — Active Shooter Preparedness &amp; Situational Awareness')">Training &mdash; Active Shooter Preparedness &amp; Situational Awareness</button>
                                 <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Executive Protection')">Executive Protection</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Youth Event Security')">Youth Event Security</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Scams')">Scams</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Threats')">Threats</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Harassment &amp; Stalking')">Harassment &amp; Stalking</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Background Checks')">Background Checks</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Attorney Support')">Attorney Support</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Insurance Claims Investigations')">Insurance Claims Investigations</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Genealogy Research')">Genealogy Research</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Missing Person Location')">Missing Person Location</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Infidelity Investigations')">Infidelity Investigations</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Skip Tracing')">Skip Tracing</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Asset Searches')">Asset Searches</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Social Media Intelligence (SOCMINT)')">Social Media Intelligence (SOCMINT)</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Process Serving')">Process Serving</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Special Event Security')">Special Event Security</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Child Custody')">Child Custody</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Active Shooter Preparedness Training')">Active Shooter Preparedness Training</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Threat Assessments')">Threat Assessments</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Travel Security Briefings')">Travel Security Briefings</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Workplace Violence Prevention')">Workplace Violence Prevention</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Emergency Action Plans')">Emergency Action Plans</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Trauma Kits &amp; Readiness')">Trauma Kits &amp; Readiness</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Crisis Management')">Crisis Management</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Situational Awareness Training')">Situational Awareness Training</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Intelligence Reports')">Intelligence Reports</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Theft Investigations')">Theft Investigations</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Integrity Testing')">Integrity Testing</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Site Surveys')">Site Surveys</button>
-                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'HR Support &amp; Consulting')">HR Support &amp; Consulting</button>
+                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Youth &amp; Special Event Security')">Youth &amp; Special Event Security</button>
+                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Personal Investigations (missing persons, infidelity, custody, scams, threats/stalking)')">Personal Investigations (missing persons, infidelity, custody, scams, threats/stalking)</button>
+                                <button type="button" class="service-tag" aria-pressed="false" onclick="toggleService(this, 'Other / Not Sure')">Other / Not Sure</button>
                             </div>
                         </div>
 
                         <div class="form-group">
-                            <label for="matter-box">Brief Description of Matter</label>
-                            <textarea id="matter-box" name="Inquiry_Description" placeholder="Provide a general overview of your inquiry (do not include Social Security numbers, financial account numbers, or privileged legal strategies)" required></textarea>
+                            <label for="matter-box">Brief description (no sensitive details yet)</label>
+                            <textarea id="matter-box" name="Inquiry_Description" placeholder="Provide a brief general overview of your inquiry (do not include sensitive or confidential case details yet)" required></textarea>
                         </div>
 
                         <p class="form-disclaimer">
-                            <strong>Communication Notice:</strong> This form opens your email client via standard unencrypted email and does not establish an investigator-client or attorney-client relationship. Do not transmit Social Security numbers, banking/medical records, or privileged legal strategies through this form. See our <a href="disclaimer.html">Legal Disclaimer</a> for details.
+                            <strong>Communication notice:</strong> This form opens your email client and sends by standard, unencrypted email. It does not establish an investigator&ndash;client relationship. For urgent or sensitive matters, call <a href="tel:9143508852">(914) 350-8852</a> instead. See our <a href="disclaimer.html">Legal Disclaimer</a> for details.
                         </p>
 
                         <button type="submit" class="btn" style="width: 100%;">Submit Consultation Inquiry</button>
@@ -310,40 +308,61 @@
         <section id="affiliates">
             <div class="container">
                 <h2>Affiliates &amp; Associates</h2>
+                <p class="affiliates-intro">Professional memberships, training, and affiliations of our managing member and firm:</p>
                 <div class="affiliates-grid">
                     <div class="affiliate-item">
                         <a href="https://nysecfbinaa.org/" target="_blank" rel="noopener noreferrer"><img src="affiliate-fbinaa.webp" alt="FBINAA Logo" width="68" height="68" loading="lazy" decoding="async"></a>
-                        <a href="https://nysecfbinaa.org/" target="_blank" rel="noopener noreferrer">FBINAA New York State &amp; Eastern Canada Chapter</a>
+                        <div class="affiliate-text">
+                            <a href="https://nysecfbinaa.org/" target="_blank" rel="noopener noreferrer">FBINAA New York State &amp; Eastern Canada Chapter</a>
+                            <span class="affiliate-caption">Member, FBI National Academy Associates</span>
+                        </div>
                     </div>
 
                     <div class="affiliate-item">
                         <a href="https://asisnyc.org/" target="_blank" rel="noopener noreferrer" class="affiliate-wordmark">ASIS</a>
-                        <a href="https://asisnyc.org/" target="_blank" rel="noopener noreferrer">ASIS International NYC Chapter</a>
+                        <div class="affiliate-text">
+                            <a href="https://asisnyc.org/" target="_blank" rel="noopener noreferrer">ASIS International NYC Chapter</a>
+                            <span class="affiliate-caption">Member</span>
+                        </div>
                     </div>
 
                     <div class="affiliate-item">
                         <a href="https://www.nypdshield.org/" target="_blank" rel="noopener noreferrer"><img src="affiliate-nypd-shield.webp" alt="NYPD Shield Logo" width="68" height="68" loading="lazy" decoding="async"></a>
-                        <a href="https://www.nypdshield.org/" target="_blank" rel="noopener noreferrer">NYPD Shield</a>
+                        <div class="affiliate-text">
+                            <a href="https://www.nypdshield.org/" target="_blank" rel="noopener noreferrer">NYPD Shield</a>
+                            <span class="affiliate-caption">Public-Private Partnership Member</span>
+                        </div>
                     </div>
 
                     <div class="affiliate-item">
                         <a href="https://www.personalprotection.com/" target="_blank" rel="noopener noreferrer"><img src="affiliate-epi.webp" alt="Executive Protection Institute Logo" width="68" height="68" loading="lazy" decoding="async"></a>
-                        <a href="https://www.personalprotection.com/" target="_blank" rel="noopener noreferrer">Executive Protection Institute</a>
+                        <div class="affiliate-text">
+                            <a href="https://www.personalprotection.com/" target="_blank" rel="noopener noreferrer">Executive Protection Institute</a>
+                            <span class="affiliate-caption">Personal Protection Specialist, Class #97</span>
+                        </div>
                     </div>
 
                     <div class="affiliate-item">
                         <a href="https://ninelivesassociate.com/home/index" target="_blank" rel="noopener noreferrer"><img src="affiliate-nine-lives.webp" alt="Nine Lives Association Logo" width="68" height="68" loading="lazy" decoding="async"></a>
-                        <a href="https://ninelivesassociate.com/home/index" target="_blank" rel="noopener noreferrer">Nine Lives</a>
+                        <div class="affiliate-text">
+                            <a href="https://ninelivesassociate.com/home/index" target="_blank" rel="noopener noreferrer">Nine Lives</a>
+                            <span class="affiliate-caption">Member, EPI Alumni Association</span>
+                        </div>
                     </div>
 
                     <div class="affiliate-item">
                         <a href="https://www.citadelprotectiongroup.com/" target="_blank" rel="noopener noreferrer"><img src="affiliate-citadel.webp" alt="Citadel Protection Group Logo" width="68" height="68" loading="lazy" decoding="async"></a>
-                        <a href="https://www.citadelprotectiongroup.com/" target="_blank" rel="noopener noreferrer">Citadel Protection Group</a>
+                        <div class="affiliate-text">
+                            <a href="https://www.citadelprotectiongroup.com/" target="_blank" rel="noopener noreferrer">Citadel Protection Group</a>
+                            <span class="affiliate-caption">Strategic Partner</span>
+                        </div>
                     </div>
 
                     <div class="affiliate-item">
                         <a href="https://proudusveteran.org/" target="_blank" rel="noopener noreferrer"><img src="affiliate-proud-us-veteran.webp" alt="Proud US Veteran Logo" width="68" height="68" loading="lazy" decoding="async"></a>
-                        <a href="https://proudusveteran.org/" target="_blank" rel="noopener noreferrer">Proud US Veteran</a>
+                        <div class="affiliate-text">
+                            <a href="https://proudusveteran.org/" target="_blank" rel="noopener noreferrer">Proud US Veteran</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -353,16 +372,15 @@
     <footer>
         <div class="footer-container">
             &copy; 2026 Lonergan Security Solutions LLC. All Rights Reserved.
-            <span class="footer-sep">|</span> Licensed by the New York State Department of State.
-            <span class="footer-sep">|</span> Private Investigator License #11000240434
+            <span class="footer-sep">|</span> Licensed by the New York State Department of State &mdash; Private Investigator License #11000240434
             <span class="footer-sep">|</span> SBA-Certified SDVOSB &amp; VOSB
-            <span class="footer-sep">|</span> Tuckahoe, NY
+            <span class="footer-sep">|</span> Based in Tuckahoe, NY &mdash; serving Westchester County &amp; New York City
             <span class="footer-sep">|</span> <a href="disclaimer.html">Legal Disclaimer</a>
             <span class="footer-sep">|</span> <a href="privacy-policy.html">Privacy Policy</a>
             <span class="footer-sep">|</span> <a href="sitemap.html">Site Map</a>
         </div>
     </footer>
 
-    <script src="main.js?v=3" defer></script>
+    <script src="main.js?v=4" defer></script>
 </body>
 </html>

@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="styles.css?v=7">
+    <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -43,10 +43,23 @@
 
             <div class="nav-actions">
                 <nav class="nav-links" aria-label="Primary navigation">
+                    <a href="index.html">Home</a>
                     <a href="index.html#about">About Us</a>
-                    <a href="index.html#services">Services</a>
-                    <a href="faqs.html">FAQs</a>
+                    <div id="servicesDropdown" class="nav-dropdown">
+                        <button id="servicesDropdownBtn" class="nav-dropdown-trigger" type="button" onclick="toggleServicesDropdown(event)" aria-expanded="false" aria-controls="servicesDropdownMenu">
+                            Our Services <span aria-hidden="true">&#9662;</span>
+                        </button>
+                        <div id="servicesDropdownMenu" class="nav-dropdown-menu">
+                            <a href="corporate-services.html">Corporate Services</a>
+                            <a href="executive-protection.html">Executive Protection</a>
+                            <a href="youth-security.html">Youth Event Security</a>
+                            <a href="background-checks.html">Background Checks &amp; Attorney Support</a>
+                            <a href="comprehensive-investigations.html">Comprehensive Investigations</a>
+                            <a href="additional-services.html">Additional Services</a>
+                        </div>
+                    </div>
                     <a href="index.html#areas">Service Area</a>
+                    <a href="faqs.html">FAQs</a>
                     <a href="index.html#contact" class="btn">Free Consultation</a>
                 </nav>
                 <div class="hamburger-wrapper">
@@ -63,8 +76,8 @@
                         <div class="menu-divider" aria-hidden="true"></div>
                         <a href="corporate-services.html">Corporate Services</a>
                         <a href="executive-protection.html">Executive Protection</a>
-                        <a href="youth-security.html"><span class="badge-new">*New*</span> Youth Event Security</a>
-                        <a href="background-checks.html">Background Checks</a>
+                        <a href="youth-security.html">Youth Event Security</a>
+                        <a href="background-checks.html">Background Checks &amp; Attorney Support</a>
                         <a href="comprehensive-investigations.html">Comprehensive Investigations</a>
                         <a href="additional-services.html">Additional Services</a>
                         <a href="faqs.html">FAQs</a>
@@ -96,7 +109,7 @@
                             <span>Managing Member Kevin C. Lonergan, credentials, and Brand Ambassador Elvis.</span>
                         </li>
                         <li>
-                            <a href="index.html#services">Core Competencies</a>
+                            <a href="index.html#services">Our Services</a>
                             <span>Overview of investigative, corporate, and protective capabilities.</span>
                         </li>
                         <li>
@@ -176,16 +189,15 @@
     <footer>
         <div class="footer-container">
             &copy; 2026 Lonergan Security Solutions LLC. All Rights Reserved.
-            <span class="footer-sep">|</span> Licensed by the New York State Department of State.
-            <span class="footer-sep">|</span> Private Investigator License #11000240434
+            <span class="footer-sep">|</span> Licensed by the New York State Department of State &mdash; Private Investigator License #11000240434
             <span class="footer-sep">|</span> SBA-Certified SDVOSB &amp; VOSB
-            <span class="footer-sep">|</span> Tuckahoe, NY
+            <span class="footer-sep">|</span> Based in Tuckahoe, NY &mdash; serving Westchester County &amp; New York City
             <span class="footer-sep">|</span> <a href="disclaimer.html">Legal Disclaimer</a>
             <span class="footer-sep">|</span> <a href="privacy-policy.html">Privacy Policy</a>
             <span class="footer-sep">|</span> <a href="sitemap.html">Site Map</a>
         </div>
     </footer>
 
-    <script src="main.js?v=3" defer></script>
+    <script src="main.js?v=4" defer></script>
 </body>
 </html>

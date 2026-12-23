@@ -272,10 +272,94 @@ header {
     color: var(--white);
 }
 
-/* Hamburger Menu */
+/* Desktop Services Dropdown */
+.nav-dropdown {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.nav-dropdown-trigger {
+    background: transparent;
+    border: none;
+    color: var(--white);
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: var(--text-ui);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 6px 2px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.2s ease;
+}
+
+.nav-dropdown-trigger:hover,
+.nav-dropdown.open .nav-dropdown-trigger {
+    color: var(--gold-light);
+}
+
+.nav-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 280px;
+    background-color: var(--white);
+    border: 1px solid var(--border-gray);
+    border-top: 3px solid var(--gold);
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    z-index: 1002;
+    flex-direction: column;
+    text-align: left;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu,
+.nav-dropdown.open .nav-dropdown-menu {
+    display: flex;
+}
+
+.nav-dropdown-menu::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 0;
+    right: 0;
+    height: 12px;
+}
+
+.nav-dropdown-menu a {
+    color: var(--navy);
+    text-transform: none;
+    letter-spacing: 0.01em;
+    font-weight: 600;
+    padding: 12px 18px;
+    border-bottom: 1px solid var(--light-gray);
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nav-dropdown-menu a:last-child {
+    border-bottom: none;
+}
+
+.nav-dropdown-menu a:hover,
+.nav-dropdown-menu a[aria-current="page"] {
+    background-color: var(--light-gray);
+    color: var(--gold-dark);
+}
+
+/* Mobile Hamburger Menu (hidden on desktop where trimmed nav + Services dropdown appear) */
 .hamburger-wrapper {
     position: relative;
-    display: flex;
+    display: none;
     align-items: center;
     margin-left: 18px;
 }
@@ -924,7 +1008,15 @@ header {
 #affiliates h2 {
     text-align: center;
     font-size: var(--text-h2);
-    margin-bottom: 36px;
+    margin-bottom: 12px;
+}
+
+.affiliates-intro {
+    text-align: center;
+    color: var(--muted-gray);
+    max-width: 680px;
+    margin: 0 auto 32px;
+    font-size: var(--text-body);
 }
 
 .affiliates-grid {
@@ -935,11 +1027,11 @@ header {
 }
 
 .affiliate-item {
-    flex: 0 1 340px;
+    flex: 0 1 350px;
     display: flex;
     align-items: center;
     gap: 16px;
-    padding: 16px 20px;
+    padding: 18px 20px;
     background-color: var(--white);
     border: 1px solid var(--border-gray);
     border-radius: var(--radius-md);
@@ -961,15 +1053,29 @@ header {
     border-radius: var(--radius-sm);
 }
 
+.affiliate-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    text-align: left;
+}
+
 .affiliate-item a {
     color: var(--navy);
-    font-weight: 600;
+    font-weight: 700;
     font-size: var(--text-body);
-    line-height: 1.35;
+    line-height: 1.3;
 }
 
 .affiliate-item a:hover {
     color: var(--gold-dark);
+}
+
+.affiliate-caption {
+    font-size: 0.92rem;
+    font-style: italic;
+    color: var(--muted-gray);
+    line-height: 1.35;
 }
 
 .affiliate-wordmark {
@@ -986,6 +1092,79 @@ header {
     font-size: var(--text-ui) !important;
     font-weight: 800;
     letter-spacing: 0.08em;
+}
+
+/* Standalone Elvis Section */
+#elvis {
+    background-color: var(--white);
+}
+
+#elvis .container {
+    padding: 52px 0;
+}
+
+/* What Happens Next Box */
+.next-steps-box {
+    background-color: var(--surface);
+    border: 1px solid var(--border-gray);
+    border-left: 4px solid var(--gold);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin: 22px 0 26px;
+}
+
+.next-steps-box h3 {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+}
+
+.next-steps-box ol {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.next-steps-box li {
+    font-size: var(--text-ui);
+    margin-bottom: 8px;
+    line-height: 1.55;
+}
+
+.next-steps-box li:last-child {
+    margin-bottom: 0;
+}
+
+/* Secondary Hero Link */
+.hero-secondary-link {
+    margin-top: 18px;
+}
+
+.hero-secondary-link a {
+    font-family: var(--font-sans);
+    font-size: var(--text-ui);
+    font-weight: 600;
+    color: #dbe6f3;
+    display: inline-block;
+    padding: 4px 8px;
+    border-bottom: 1px solid rgba(255, 212, 102, 0.4);
+}
+
+.hero-secondary-link a:hover {
+    color: var(--gold-light);
+    border-bottom-color: var(--gold-light);
+}
+
+/* Service Category Anchors */
+.service-category-heading {
+    font-size: var(--text-h3);
+    color: var(--navy);
+    margin: 34px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--gold);
+    scroll-margin-top: 24px;
+}
+
+.service-category-heading:first-of-type {
+    margin-top: 0;
 }
 
 /* ================================
@@ -1345,6 +1524,7 @@ footer .footer-sep {
     }
 
     .hamburger-wrapper {
+        display: flex;
         position: static;
         margin-left: 0;
     }
