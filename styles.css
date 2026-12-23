@@ -1,13 +1,14 @@
 /* Lonergan Security Solutions LLC — Shared Stylesheet */
 
 :root {
+    --header-blue: #064382;
     --navy: #1a365d;
     --navy-deep: #10243f;
     --navy-dark: #0b1a2e;
     --gold: #b8860b;
     --gold-dark: #946a07;
     --gold-hover: #7c5805;
-    --gold-light: #e6be5a;
+    --gold-light: #ffd466;
     --crimson: #c62828;
     --crimson-hover: #a71d1d;
     --white: #ffffff;
@@ -24,11 +25,11 @@
 
     /* Unified Professional Typography Scale */
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    --text-body: 1.0625rem;               /* 17px — uniform readable body size */
-    --text-ui: 0.9375rem;                 /* 15px — crisp nav, tags, footer, legal notes */
-    --text-h3: 1.3125rem;                 /* 21px — cards, subsections, FAQ titles */
-    --text-h2: clamp(1.65rem, 3vw, 2.1rem);   /* 26px–34px — section titles */
-    --text-h1: clamp(1.95rem, 4vw, 2.65rem);  /* 31px–42px — page & hero titles */
+    --text-body: 1.125rem;                    /* 18px — larger, easy-to-read body size */
+    --text-ui: 1rem;                          /* 16px — readable nav, tags, footer, legal notes */
+    --text-h3: 1.4rem;                        /* 22.4px — cards, subsections, FAQ titles */
+    --text-h2: clamp(1.75rem, 3.2vw, 2.25rem);/* 28px–36px — section titles */
+    --text-h1: clamp(2.1rem, 4.4vw, 2.85rem); /* 34px–46px — page & hero titles */
 }
 
 *, *::before, *::after {
@@ -161,11 +162,12 @@ textarea:focus-visible {
    Navigation Header
    ================================ */
 header {
-    background-color: var(--white);
-    box-shadow: 0 2px 12px rgba(16, 36, 63, 0.08);
+    background-color: var(--header-blue);
+    box-shadow: 0 2px 14px rgba(10, 25, 47, 0.25);
     position: relative;
     z-index: 1000;
-    padding: 14px 0 12px;
+    width: 100%;
+    padding: 18px 0 14px;
     border-bottom: 3px solid var(--gold);
 }
 
@@ -175,10 +177,10 @@ header {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 92%;
-    max-width: 1180px;
+    width: 94%;
+    max-width: 1240px;
     margin: 0 auto;
-    gap: 10px;
+    gap: 12px;
 }
 
 .brand-stack {
@@ -187,37 +189,44 @@ header {
     align-items: center;
     justify-content: center;
     text-align: center;
+    width: 100%;
+}
+
+.logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
 
 .logo img {
     height: auto;
-    max-height: 150px;
+    max-height: 160px;
     width: auto;
-    max-width: min(460px, 88vw);
+    max-width: min(680px, 90vw);
     display: block;
     margin: 0 auto;
-    border-radius: 6px;
-    box-shadow: 0 4px 14px rgba(16, 36, 63, 0.22);
+    border-radius: 0;
+    box-shadow: none;
 }
 
 .header-phone {
-    color: var(--gold-dark);
+    color: var(--gold-light);
     font-family: var(--font-sans);
     font-weight: 700;
-    font-size: clamp(1.2rem, 3.6vw, 1.45rem);
+    font-size: clamp(1.3rem, 4vw, 1.65rem);
     letter-spacing: 0.02em;
     margin-top: 6px;
     text-align: center;
 }
 
 .header-phone a {
-    color: var(--gold-dark);
+    color: var(--gold-light);
     display: inline-block;
-    padding: 2px 6px;
+    padding: 2px 8px;
 }
 
 .header-phone a:hover {
-    color: var(--navy);
+    color: var(--white);
 }
 
 .nav-actions {
@@ -225,19 +234,20 @@ header {
     align-items: center;
     justify-content: center;
     width: 100%;
-    padding-top: 10px;
-    border-top: 1px solid var(--border-gray);
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .nav-links {
     display: flex;
-    gap: 24px;
+    gap: 26px;
     align-items: center;
     flex-wrap: wrap;
     justify-content: center;
 }
 
 .nav-links a {
+    color: var(--white);
     font-family: var(--font-sans);
     font-weight: 700;
     font-size: var(--text-ui);
@@ -246,10 +256,20 @@ header {
     padding: 6px 2px;
 }
 
+.nav-links a:hover {
+    color: var(--gold-light);
+}
+
 .nav-links a.btn {
+    background-color: var(--gold);
     color: var(--white);
-    padding: 10px 20px;
-    min-height: 42px;
+    padding: 10px 22px;
+    min-height: 44px;
+}
+
+.nav-links a.btn:hover {
+    background-color: var(--gold-dark);
+    color: var(--white);
 }
 
 /* Hamburger Menu */
@@ -266,10 +286,10 @@ header {
     justify-content: center;
     align-items: center;
     gap: 5px;
-    width: 42px;
-    height: 42px;
-    background: var(--surface);
-    border: 1px solid var(--border-gray);
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.38);
     border-radius: var(--radius-sm);
     cursor: pointer;
     padding: 8px;
@@ -278,14 +298,14 @@ header {
 }
 
 .hamburger-btn:hover {
-    background-color: var(--light-gray);
-    border-color: var(--navy);
+    background-color: rgba(255, 255, 255, 0.22);
+    border-color: var(--gold-light);
 }
 
 .hamburger-btn span {
     width: 22px;
     height: 2.5px;
-    background: var(--navy);
+    background: var(--white);
     border-radius: 4px;
     transition: transform 0.25s ease, opacity 0.2s ease;
     transform-origin: center;
@@ -1299,18 +1319,18 @@ footer .footer-sep {
     }
 
     .brand-stack {
-        padding: 0 50px;
+        padding: 0 48px;
         width: 100%;
     }
 
     .logo img {
-        max-height: 96px;
-        max-width: min(290px, 100%);
+        max-height: 112px;
+        max-width: 100%;
     }
 
     .header-phone {
         margin-top: 6px;
-        font-size: 1.2rem;
+        font-size: 1.3rem;
     }
 
     .nav-actions {
