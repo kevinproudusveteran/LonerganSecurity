@@ -125,6 +125,7 @@ header {
     max-height: 70px;
     width: auto;
     display: block;
+    border-radius: 5px;
 }
 
 .header-phone {
