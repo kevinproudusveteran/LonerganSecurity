@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FAQs | Lonergan Security Solutions LLC</title>
-    <meta name="description" content="Answers to common questions on NYS private investigator licensing (#11000240434), surety bonding, pricing, and free initial consultations.">
+    <meta name="description" content="Answers to common questions on NYS private investigator licensing (#11000240434), surety bonding, pricing, response times, and service areas.">
     <meta name="theme-color" content="#064382">
     <link rel="canonical" href="https://lonergansecuritysolutions.com/faqs.html">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -12,20 +12,21 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Lonergan Security Solutions LLC">
     <meta property="og:title" content="FAQs | Lonergan Security Solutions LLC">
-    <meta property="og:description" content="Answers to common questions on NYS private investigator licensing (#11000240434), surety bonding, pricing, and free initial consultations.">
+    <meta property="og:description" content="Answers to common questions on NYS private investigator licensing (#11000240434), surety bonding, pricing, response times, and service areas.">
     <meta property="og:url" content="https://lonergansecuritysolutions.com/faqs.html">
     <meta property="og:image" content="https://lonergansecuritysolutions.com/emblem.png">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="FAQs | Lonergan Security Solutions LLC">
-    <meta name="twitter:description" content="Answers to common questions on NYS private investigator licensing (#11000240434), surety bonding, pricing, and free initial consultations.">
+    <meta name="twitter:description" content="Answers to common questions on NYS private investigator licensing (#11000240434), surety bonding, pricing, response times, and service areas.">
     <meta name="twitter:image" content="https://lonergansecuritysolutions.com/emblem.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="styles.css?v=7">
+    <link rel="stylesheet" href="styles.css?v=8">
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -36,7 +37,7 @@
                 "name": "Are you a Licensed NYS Private Investigator?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Lonergan Security Solutions LLC is Licensed by the New York State Department of State (Private Investigator License #11000240434). Active license status may be verified through the NYS Department of State Licensee Search."
+                    "text": "Yes. Lonergan Security Solutions LLC is Licensed by the New York State Department of State (Private Investigator License #11000240434). Active license status may be verified through the NYS Department of State Licensee Search at https://dos.ny.gov/licensee-search."
                 }
             },
             {
@@ -49,10 +50,10 @@
             },
             {
                 "@type": "Question",
-                "name": "Value vs. Price — Why do experience and results matter?",
+                "name": "Why choose Lonergan Security Solutions?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Quality and outstanding service are what set us apart. Backed by a Law Enforcement and Fortune 500 Corporate Security background, we tailor our approach to our clients' needs."
+                    "text": "Every engagement is led personally by our managing member — a retired NYPD Detective Squad Sergeant, FBI National Academy graduate (Session #251), and former Fortune 500 corporate security executive — not handed off to subcontractors you have never met. We are licensed by the NYS Department of State, bonded and insured, and SBA-certified as a Service-Disabled Veteran-Owned Small Business. You receive a written Advance Statement of Services and Charges before work begins, and court-ready documentation when the work concludes."
                 }
             },
             {
@@ -60,7 +61,23 @@
                 "name": "What will your firm charge me?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "We provide a free initial consultation to discuss your case. Prior to beginning any engagement, we provide an Advance Statement of Services and Charges in accordance with New York regulations (19 NYCRR § 173.1)."
+                    "text": "We provide a free initial consultation to discuss your case. Prior to beginning any engagement, we provide an Advance Statement of Services and Charges in accordance with New York regulations (19 NYCRR § 173.1), including any anticipated expenses such as travel, tolls, parking, or courtroom testimony fees."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How quickly will you respond, and is my inquiry confidential?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We respond to consultation requests within one business day. Initial inquiries are treated as confidential and screened for conflicts before any engagement; please do not send sensitive details until we have spoken and agreed on a secure channel. For urgent matters, call (914) 350-8852."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Where do you operate?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We are based in Tuckahoe, NY, and serve Westchester County and New York City. National and international consulting for corporate retainers is available upon request, subject to applicable licensing and laws."
                 }
             }
         ]
@@ -83,10 +100,23 @@
 
             <div class="nav-actions">
                 <nav class="nav-links" aria-label="Primary navigation">
+                    <a href="index.html">Home</a>
                     <a href="index.html#about">About Us</a>
-                    <a href="index.html#services">Services</a>
-                    <a href="faqs.html" aria-current="page">FAQs</a>
+                    <div id="servicesDropdown" class="nav-dropdown">
+                        <button id="servicesDropdownBtn" class="nav-dropdown-trigger" type="button" onclick="toggleServicesDropdown(event)" aria-expanded="false" aria-controls="servicesDropdownMenu">
+                            Our Services <span aria-hidden="true">&#9662;</span>
+                        </button>
+                        <div id="servicesDropdownMenu" class="nav-dropdown-menu">
+                            <a href="corporate-services.html">Corporate Services</a>
+                            <a href="executive-protection.html">Executive Protection</a>
+                            <a href="youth-security.html">Youth Event Security</a>
+                            <a href="background-checks.html">Background Checks &amp; Attorney Support</a>
+                            <a href="comprehensive-investigations.html">Comprehensive Investigations</a>
+                            <a href="additional-services.html">Additional Services</a>
+                        </div>
+                    </div>
                     <a href="index.html#areas">Service Area</a>
+                    <a href="faqs.html" aria-current="page">FAQs</a>
                     <a href="index.html#contact" class="btn">Free Consultation</a>
                 </nav>
                 <div class="hamburger-wrapper">
@@ -103,8 +133,8 @@
                         <div class="menu-divider" aria-hidden="true"></div>
                         <a href="corporate-services.html">Corporate Services</a>
                         <a href="executive-protection.html">Executive Protection</a>
-                        <a href="youth-security.html"><span class="badge-new">*New*</span> Youth Event Security</a>
-                        <a href="background-checks.html">Background Checks</a>
+                        <a href="youth-security.html">Youth Event Security</a>
+                        <a href="background-checks.html">Background Checks &amp; Attorney Support</a>
                         <a href="comprehensive-investigations.html">Comprehensive Investigations</a>
                         <a href="additional-services.html">Additional Services</a>
                         <a href="faqs.html" aria-current="page">FAQs</a>
@@ -119,7 +149,7 @@
     <main id="main-content">
         <div class="page-header">
             <h1>Frequently Asked Questions</h1>
-            <p>Licensing, insurance, fee transparency, and what to expect when working with our firm.</p>
+            <p>Licensing, insurance, fee transparency, response times, and what to expect when working with our firm.</p>
         </div>
 
         <section id="faq">
@@ -127,19 +157,27 @@
                 <div class="faq-list">
                     <div class="faq-card">
                         <h2>1. Are you a Licensed NYS Private Investigator?</h2>
-                        <p>Yes. Lonergan Security Solutions LLC is Licensed by the New York State Department of State (Private Investigator License #11000240434). Active license status may be verified through the NYS Department of State Licensee Search.</p>
+                        <p>Yes. Lonergan Security Solutions LLC is Licensed by the New York State Department of State (Private Investigator License #11000240434). Active license status may be verified through the <a href="https://dos.ny.gov/licensee-search" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; font-weight: 700;">NYS Department of State Licensee Search</a>.</p>
                     </div>
                     <div class="faq-card">
                         <h2>2. Are you Bonded and Insured?</h2>
                         <p>Yes. We maintain the statutory surety bond filed with the New York State Department of State and ensure all required insurance and compliance paperwork is kept up to date.</p>
                     </div>
                     <div class="faq-card">
-                        <h2>3. Value vs. Price &mdash; Why do experience and results matter?</h2>
-                        <p>The cheapest outfit can offer a low-ball price, but quality and outstanding service are what set us apart. Backed by a Law Enforcement and Fortune 500 Corporate Security background, we tailor our approach to our clients' needs.</p>
+                        <h2>3. Why choose Lonergan Security Solutions?</h2>
+                        <p>Every engagement is led personally by our managing member &mdash; a retired NYPD Detective Squad Sergeant, FBI National Academy graduate (Session #251), and former Fortune 500 corporate security executive &mdash; not handed off to subcontractors you have never met. We are licensed by the NYS Department of State, bonded and insured, and SBA-certified as a Service-Disabled Veteran-Owned Small Business. You receive a written Advance Statement of Services and Charges before work begins, and court-ready documentation when the work concludes.</p>
                     </div>
                     <div class="faq-card">
                         <h2>4. What will your firm charge me?</h2>
-                        <p>We provide a free initial consultation to discuss your case. Pricing depends on scope—a targeted background check and multi-day surveillance require different resources. Prior to beginning any engagement, we provide an Advance Statement of Services and Charges in accordance with New York regulations (19 NYCRR &sect; 173.1), including any anticipated expenses such as travel, tolls, parking, or courtroom testimony fees.</p>
+                        <p>We provide a free initial consultation to discuss your case. Pricing depends on scope&mdash;a targeted background check and multi-day surveillance require different resources. Prior to beginning any engagement, we provide an Advance Statement of Services and Charges in accordance with New York regulations (19 NYCRR &sect; 173.1), including any anticipated expenses such as travel, tolls, parking, or courtroom testimony fees.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h2>5. How quickly will you respond, and is my inquiry confidential?</h2>
+                        <p>We respond to consultation requests within one business day. Initial inquiries are treated as confidential and screened for conflicts before any engagement; please do not send sensitive details until we have spoken and agreed on a secure channel. For urgent matters, call <a href="tel:9143508852" style="text-decoration: underline; font-weight: 700;">(914) 350-8852</a>.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h2>6. Where do you operate?</h2>
+                        <p>We are based in Tuckahoe, NY, and serve Westchester County and New York City. National and international consulting for corporate retainers is available upon request, subject to applicable licensing and laws.</p>
                     </div>
                 </div>
                 <div class="cta-center">
@@ -152,16 +190,15 @@
     <footer>
         <div class="footer-container">
             &copy; 2026 Lonergan Security Solutions LLC. All Rights Reserved.
-            <span class="footer-sep">|</span> Licensed by the New York State Department of State.
-            <span class="footer-sep">|</span> Private Investigator License #11000240434
+            <span class="footer-sep">|</span> Licensed by the New York State Department of State &mdash; Private Investigator License #11000240434
             <span class="footer-sep">|</span> SBA-Certified SDVOSB &amp; VOSB
-            <span class="footer-sep">|</span> Tuckahoe, NY
+            <span class="footer-sep">|</span> Based in Tuckahoe, NY &mdash; serving Westchester County &amp; New York City
             <span class="footer-sep">|</span> <a href="disclaimer.html">Legal Disclaimer</a>
             <span class="footer-sep">|</span> <a href="privacy-policy.html">Privacy Policy</a>
             <span class="footer-sep">|</span> <a href="sitemap.html">Site Map</a>
         </div>
     </footer>
 
-    <script src="main.js?v=3" defer></script>
+    <script src="main.js?v=4" defer></script>
 </body>
 </html>
