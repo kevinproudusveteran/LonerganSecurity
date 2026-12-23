@@ -1,23 +1,29 @@
 /* Lonergan Security Solutions LLC — Shared Navigation & Contact Form Controls */
 
-function toggleMenu() {
+function setMenuState(isOpen) {
     var menu = document.getElementById("navMenu");
     var btn = document.getElementById("hamburgerBtn");
     if (!menu) return;
-    var isOpen = menu.classList.toggle("open");
+    menu.classList.toggle("open", isOpen);
     if (btn) {
+        btn.classList.toggle("open", isOpen);
         btn.setAttribute("aria-expanded", String(isOpen));
     }
+}
+
+function toggleMenu() {
+    var menu = document.getElementById("navMenu");
+    if (!menu) return;
+    setMenuState(!menu.classList.contains("open"));
 }
 
 document.addEventListener("click", function (event) {
     var menu = document.getElementById("navMenu");
     var btn = document.getElementById("hamburgerBtn");
     if (!menu || !menu.classList.contains("open")) return;
-    var wrapper = menu.closest(".hamburger-wrapper");
-    if (wrapper && !wrapper.contains(event.target)) {
-        menu.classList.remove("open");
-        if (btn) btn.setAttribute("aria-expanded", "false");
+    var clickedInside = menu.contains(event.target) || (btn && btn.contains(event.target));
+    if (!clickedInside) {
+        setMenuState(false);
     }
 });
 
@@ -26,11 +32,8 @@ document.addEventListener("keydown", function (event) {
     var menu = document.getElementById("navMenu");
     var btn = document.getElementById("hamburgerBtn");
     if (menu && menu.classList.contains("open")) {
-        menu.classList.remove("open");
-        if (btn) {
-            btn.setAttribute("aria-expanded", "false");
-            btn.focus();
-        }
+        setMenuState(false);
+        if (btn) btn.focus();
     }
 });
 
