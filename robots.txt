@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lonergansecuritysolutions.com/sitemap.xml
